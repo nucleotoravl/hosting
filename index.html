@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alquiler de Habitaciones | Confort y Seguridad</title>
+    <meta name="description"
+        content="Habitaciones cómodas y seguras para familias y profesionales. Desde S/35 la noche. Reserva tu estancia hoy.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <!-- Placeholder for icons, might need replacement or local icons if offline -->
+    <!-- Using a CDN for icons for now, if it fails I'll fallback to text or SVG -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">RoomStay</a>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#habitaciones">Habitaciones</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto" class="btn btn-primary">Reservar</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Tu Hogar Lejos de Casa</h1>
+            <p>Habitaciones privadas, seguras y confortables para familias y profesionales. Experimenta la tranquilidad
+                que mereces.</p>
+            <div style="display: flex; gap: 15px;">
+                <a href="#habitaciones" class="btn btn-primary">Ver Habitaciones</a>
+                <a href="#contacto" class="btn btn-outline">Contáctanos</a>
+            </div>
+            <p style="margin-top: 20px; font-size: 0.9rem; font-weight: 600; color: var(--primary);">Desde S/35.00 por
+                noche</p>
+        </div>
+    </section>
+
+    <!-- Metrics/Trust -->
+    <div style="background: white; padding: 40px 0; border-bottom: 1px solid var(--border);">
+        <div class="container"
+            style="display: flex; justify-content: space-around; flex-wrap: wrap; text-align: center; gap: 20px;">
+            <div>
+                <h3 style="font-size: 2rem; color: var(--primary);">+500</h3>
+                <p style="color: var(--text-muted);">Huéspedes Felices</p>
+            </div>
+            <div>
+                <h3 style="font-size: 2rem; color: var(--primary);">24/7</h3>
+                <p style="color: var(--text-muted);">Seguridad</p>
+            </div>
+            <div>
+                <h3 style="font-size: 2rem; color: var(--primary);">4.9</h3>
+                <p style="color: var(--text-muted);">Calificación</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <section class="features" id="servicios">
+        <div class="container">
+            <div class="section-title">
+                <h2>Todo lo que necesitas</h2>
+                <p>Nuestras instalaciones están equipadas para brindarte la mejor experiencia.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fa-solid fa-wifi feature-icon"></i>
+                    <h3>Internet de Alta Velocidad</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Conexión fibra óptica ideal para teletrabajo
+                        y streaming.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fa-solid fa-shower feature-icon"></i>
+                    <h3>Agua Caliente 24/7</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Relájate en cualquier momento con nuestras
+                        duchas modernas.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fa-solid fa-shield-halved feature-icon"></i>
+                    <h3>Seguridad Total</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Cámaras de vigilancia y control de acceso
+                        para tu tranquilidad.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fa-solid fa-location-dot feature-icon"></i>
+                    <h3>Ubicación Céntrica</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Cerca de centros comerciales, parques y
+                        transporte público.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fa-solid fa-tv feature-icon"></i>
+                    <h3>Smart TV</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Entretenimiento en tu habitación con acceso
+                        a streaming.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fa-solid fa-kitchen-set feature-icon"></i>
+                    <h3>Cocina Compartida</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Área equipada para preparar tus alimentos si
+                        lo deseas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section class="rooms" id="habitaciones">
+        <div class="container">
+            <div class="section-title">
+                <h2>Alojamientos destacados</h2>
+                <p>Encuentra el lugar ideal para tu próxima estadía.</p>
+            </div>
+            <div class="rooms-grid">
+                <!-- Room 1 -->
+                <article class="room-card" onclick="window.location.href='#contacto'">
+                    <div class="room-image-container">
+                        <i class="fa-regular fa-heart heart-icon"></i>
+                        <div class="room-image"
+                            style="background-image: url('https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <div class="room-header">
+                            <h3 class="room-title">Habitación Simple</h3>
+                            <div class="room-rating"><i class="fa-solid fa-star"></i> 4.8</div>
+                        </div>
+                        <p class="room-details">Cama 1.5 plz • Wi-Fi</p>
+                        <p class="room-details">Ideal para viajeros solos</p>
+                        <div class="room-price-line"><span class="price-bold">S/ 35</span> noche</div>
+                    </div>
+                </article>
+
+                <!-- Room 2 - Image Updated as requested -->
+                <article class="room-card" onclick="window.location.href='#contacto'">
+                    <div class="room-image-container">
+                        <i class="fa-regular fa-heart heart-icon"></i>
+                        <!-- Updated to a very nice modern bedroom -->
+                        <div class="room-image"
+                            style="background-image: url('https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <div class="room-header">
+                            <h3 class="room-title">Habitación Doble</h3>
+                            <div class="room-rating"><i class="fa-solid fa-star"></i> 4.95</div>
+                        </div>
+                        <p class="room-details">Cama 2 plz • Baño Propio</p>
+                        <p class="room-details">Anfitrión: Superhost</p>
+                        <div class="room-price-line"><span class="price-bold">S/ 50</span> noche</div>
+                    </div>
+                </article>
+
+                <!-- Room 3 -->
+                <article class="room-card" onclick="window.location.href='#contacto'">
+                    <div class="room-image-container">
+                        <i class="fa-regular fa-heart heart-icon"></i>
+                        <div class="room-image"
+                            style="background-image: url('https://images.unsplash.com/photo-1566665797739-1674de7a421a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <div class="room-header">
+                            <h3 class="room-title">Suite Familiar</h3>
+                            <div class="room-rating"><i class="fa-solid fa-star"></i> 5.0</div>
+                        </div>
+                        <p class="room-details">2 Camas • Vista a la calle</p>
+                        <p class="room-details">Espacio amplio</p>
+                        <div class="room-price-line"><span class="price-bold">S/ 80</span> noche</div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA / Location Placeholder -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <div class="contact-box">
+                <h2>¿Listo para reservar?</h2>
+                <p>Contáctanos directamente por WhatsApp para confirmar disponibilidad y precios especiales por estadías
+                    largas.</p>
+                <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+                    <a href="https://wa.me/51978050339" class="btn btn-primary" target="_blank"><i
+                            class="fa-brands fa-whatsapp"></i> Chatear al WhatsApp</a>
+                    <a href="tel:+51978050339" class="btn btn"
+                        style="background: rgba(255,255,255,0.2); color: white;">Llamar (978 050 339)</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 RoomStay - Alquiler de Habitaciones. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
